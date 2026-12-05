@@ -2,7 +2,7 @@
 
 Code and data for the paper:
 
-> M. Hachhach, *Does whole-fruit valorisation pay? Techno-economic analysis and carbon footprint of argan (Argania spinosa) biorefinery options, from integrated plants to a regional residue hub*. Submitted to RSC Sustainability, 2026.
+> M. Hachhach, *Argan biorefinery: process model, techno-economics and carbon footprint*. Submitted to RSC Sustainability, 2026.
 
 Argan oil comes from the kernel, which is about 6 % of the dried fruit. The pulp, shell and press cake are often proposed as feedstocks for bioproducts and energy. This repository holds the open model used to test whether that actually pays. It compares an oil-only plant with plants that add saponin extraction from the press cake, anaerobic digestion of the pulp with combined heat and power, and slow pyrolysis of the shell. It also models a stand-alone regional hub that buys residues from many cooperatives.
 
